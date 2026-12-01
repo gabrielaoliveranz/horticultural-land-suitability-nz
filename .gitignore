@@ -13,3 +13,6 @@ powerbi/NOTAS_conexion_y_refresh.md
 
 # Backups from the parcel-dedup fix session, not for git
 *.bak-preparceldedup
+
+# Local working conventions, not for the public repo
+CLAUDE.md

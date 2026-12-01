@@ -52,7 +52,7 @@ Fase 2 ingestion and Fase 3 scoring complete. Two files generated so far
     region-wide figure down).
   - `expansion_candidates` — `src/regional_summary_expansion.py`
     (keyed on `source_id`, no geometry — join back to
-    `parcels_linz.geojson` for mapping): the 13,040 parcels with
+    `parcels_linz.geojson` for mapping): the 9,557 parcels with
     suitability_score >= 8.0 that aren't already LCDB-classified as
     orchard/vineyard/perennial crop. See `docs/methodology.md`,
     "Regional summary and expansion candidates (business questions 1

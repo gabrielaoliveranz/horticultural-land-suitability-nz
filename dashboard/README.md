@@ -57,7 +57,7 @@ dashboard/
   `expansion_candidates`, coloured/filterable by LCDB class instead of
   suitability level (subzone filter + LCDB class filter, both with
   "All"), hover tooltip, spinner on load. Excludes urban/settlement LCDB
-  classes at the display layer (13,040 → 11,378 shown) — a known gap in
+  classes at the display layer (9,557 → 9,001 shown) — a known gap in
   the underlying `expansion_candidates` table itself, logged in
   `docs/methodology.md` as a refinement still to push back into
   `regional_summary_expansion.py`.
