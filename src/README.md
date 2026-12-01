@@ -118,8 +118,8 @@ their own:
   `get_connection()`, a thin context-managed wrapper around
   `sqlite3.connect()`. Every other script and every dashboard page
   that touches `data/processed/` or `data/external/` imports these
-  rather than redefining them locally — see CLAUDE.md, "Paths and
-  configuration have one home".
+  rather than redefining them locally; one home for all paths and
+  configuration.
 - `api_retry.py` — `get_with_retry()`, a bounded exponential-backoff
   wrapper around `requests.get()` used by `ingest_linz.py` and
   `ingest_climate_risk.py`. Retries connection errors, timeouts, HTTP
